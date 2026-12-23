@@ -8,3 +8,6 @@
 [submodule "newscatcheR"]
 	path = newscatcheR
 	url = https://github.com/discindo/newscatcher
+[submodule "r2lambda"]
+	path = r2lambda
+	url = https://github.com/discindo/r2lambda
